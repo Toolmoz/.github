@@ -18,6 +18,10 @@ Each Python project has a `demo.py` script that generates a sample locally. Star
 
 [Palette Extractor](https://github.com/Toolmoz/palette-extractor) turns an image into a set of colours you can export as CSS or JSON. Paste the hex codes into [Contrast Matrix](https://github.com/Toolmoz/contrast-matrix) to see which pairs work for text. Download either project and open its `index.html` offline.
 
+## Use UK tax and pay figures in your code
+
+[UK Tax and Pay](https://github.com/Toolmoz/uk-tax-and-pay) holds tax bands, stamp duty, National Insurance, student loan, minimum wage, redundancy and bank holiday figures as JSON. Each file gives its dates and official sources. Use the JavaScript functions, the command line tool, or read the files from any language.
+
 ## Add a calculator to a website
 
 Use [self-hosted calculators](https://github.com/Toolmoz/calculators) for a standalone JavaScript widget, or see [embed examples](https://github.com/Toolmoz/embed-examples) for responsive frames that load from Toolmoz.com.
